@@ -17,3 +17,7 @@ def square(a):
 
 def test_23(name):
     print("good morning{name}")
+
+def test_func():
+    print("checking logic")
+
