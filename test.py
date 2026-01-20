@@ -20,4 +20,5 @@ def test_23(name):
 
 def test_func():
     print("checking logic")
-
+def today():
+    print(" I am in your laptop")
